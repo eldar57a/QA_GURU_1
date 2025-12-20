@@ -8,7 +8,8 @@ public class NegativeTests {
 
     @Test
     void lockedUserTest() {
-        open("https://www.saucedemo.com/1111///");
+        open("https://www.saucedemo.com/");
+        open("https://www.saucedemo.com/");
         $("#user-name").setValue("locked_out_user");
         $("[data-test=password]").setValue("secret_sauce");
         $(".submit-button").click();
@@ -18,7 +19,7 @@ public class NegativeTests {
 
     @Test
      void blockedShippingTest(){
-        open("https://www.saucedemo.com/111//1////");
+        open("https://www.saucedemo.com/");
         $("#user-name").setValue("error_user");
         $("[data-test=password]").setValue("secret_sauce");
         $(".submit-button").click();
