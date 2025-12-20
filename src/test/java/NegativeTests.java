@@ -18,7 +18,7 @@ public class NegativeTests {
 
     @Test
      void blockedShippingTest(){
-        open("https://www.saucedemo.com/""");
+        open("https://www.saucedemo.com/////");
         $("#user-name").setValue("error_user");
         $("[data-test=password]").setValue("secret_sauce");
         $(".submit-button").click();
