@@ -13,7 +13,7 @@ public class NegativeTests {
         $("[data-test=password]").setValue("secret_sauce");
         $(".submit-button").click();
         $("[data-test=error]").shouldHave(text("Epic sadface: Sorry, this user has been locked out."));
-        sleep(8000);
+        sleep(7000);
     }
 
     @Test
