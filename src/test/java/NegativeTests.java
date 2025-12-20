@@ -9,6 +9,7 @@ public class NegativeTests {
     @Test
     void lockedUserTest() {
         open("https://www.saucedemo.com/");
+        open("https://www.saucedemo.com/");
         $("#user-name").setValue("locked_out_user");
         $("[data-test=password]").setValue("secret_sauce");
         $(".submit-button").click();
@@ -32,4 +33,5 @@ public class NegativeTests {
         sleep(5000);
     }
 }
+
 
